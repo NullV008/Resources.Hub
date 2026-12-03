@@ -3,21 +3,21 @@
 
 > Global Student Resources & Education Discounts Hub · 全球学生 / 教师优惠与免费资源完整索引
 
-[![Offers](https://img.shields.io/badge/offers-314-blue)](data/offers.json) [![Categories](https://img.shields.io/badge/categories-9-green)](docs/categories/) [![Nav](https://img.shields.io/badge/nav-267-purple)](nav/README.md) [![Buy](https://img.shields.io/badge/buy-6-orange)](docs/buy-recommendations.md) [![Verify](https://img.shields.io/badge/verify-eduverify.net-brightgreen)](https://eduverify.net/) [![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Offers](https://img.shields.io/badge/offers-316-blue)](data/offers.json) [![Categories](https://img.shields.io/badge/categories-9-green)](docs/categories/) [![Nav](https://img.shields.io/badge/nav-267-purple)](nav/README.md) [![Buy](https://img.shields.io/badge/buy-6-orange)](docs/buy-recommendations.md) [![Verify](https://img.shields.io/badge/verify-eduverify.net-brightgreen)](https://eduverify.net/) [![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
 
 ## 📊 概览 / Overview
 
 | 项目 | 数值 |
 | --- | --- |
-| 福利总数 / Offers | **328** |
-| 有效 / Active | 314 |
+| 福利总数 / Offers | **330** |
+| 有效 / Active | 316 |
 | 已结束 / Ended | 13 |
 | 已暂停 / Paused | 1 |
 | 分类数 / Categories | **9** |
-| 含官网领取链接 / With official links | 328 |
-| 含领取步骤 / With claim steps | 328 |
+| 含官网领取链接 / With official links | 330 |
+| 含领取步骤 / With claim steps | 330 |
 | [nav 前台页面 / Nav pages](nav/README.md) | 267 |
-| 教育邮箱购买参考入口 / Purchase entries | 6 |
+| 购买参考入口 / Purchase entries | 6 |
 | 邮箱核验工具 / Email verification | [eduverify.net](https://eduverify.net/) |
 | 语言 / Languages | 简体中文 · English |
 
@@ -28,10 +28,10 @@
 | 分类 Category | 数量 | 详情 |
 | --- | ---: | --- |
 | 🤖 AI 助手 / AI Assistants | 47 | [查看 →](docs/categories/ai.md) |
-| 🛠️ 开发者工具 / Developer Tools | 63 | [查看 →](docs/categories/dev.md) |
+| 🛠️ 开发者工具 / Developer Tools | 64 | [查看 →](docs/categories/dev.md) |
 | ☁️ 云计算与托管 / Cloud & Hosting | 32 | [查看 →](docs/categories/cloud.md) |
 | ⚡ 效率工具 / Productivity | 63 | [查看 →](docs/categories/productivity.md) |
-| 🎨 设计与创意 / Design & Creative | 31 | [查看 →](docs/categories/design.md) |
+| 🎨 设计与创意 / Design & Creative | 32 | [查看 →](docs/categories/design.md) |
 | 📚 学习与科研 / Learning & Research | 40 | [查看 →](docs/categories/learning.md) |
 | 🔒 安全与隐私 / Security & Privacy | 23 | [查看 →](docs/categories/security.md) |
 | 🎬 娱乐与影音 / Entertainment | 15 | [查看 →](docs/categories/entertainment.md) |
@@ -155,13 +155,13 @@
 | [Wiro 学生 $200 额度](offers/wiro-student-credits.md) | wiro.ai | 额度 / 赠送金 | 学生 | 2026-11-23 | Active |
 | [Kimi for Science 国内额度](offers/kimi-for-science.md) | kimi.com | 额度 / 赠送金 | 所有人（含师生） | 2026-11-27 | Active |
 | [Kimi for Science 国际额度](offers/kimi-for-science-international.md) | kimi.ai | 额度 / 赠送金 | 所有人（含师生） | 2026-11-27 | Active |
-| [Langfuse 学术 Cloud 额度](offers/langfuse-research.md) | langfuse.com | 额度 / 赠送金 | 所有人（含师生） | 2026-11-27 | Active |
+| [Langfuse 学术 Cloud 额度](offers/langfuse-research.md) | langfuse.com | 额度 / 赠送金 | 所有人（含师生） | 2026-11-25 | Active |
 
 </details>
 
-### 🛠️ 开发者工具 / Developer Tools (63)
+### 🛠️ 开发者工具 / Developer Tools (64)
 
-<details><summary>展开 / Expand (63)</summary>
+<details><summary>展开 / Expand (64)</summary>
 
 | 福利 / Offer | 站点 | 类型 | 人群 | 核实日期 | 状态 |
 | --- | --- | --- | --- | --- | --- |
@@ -209,25 +209,26 @@
 | [Sentry 教育计划](offers/sentry-for-education.md) | sentry.io | 额度 / 赠送金 | 所有人（含师生） | 2026-09-26 | Active |
 | [Bitbucket 学术账户](offers/bitbucket-academic-account.md) | bitbucket.org | 免费 | 所有人（含师生） | 2026-09-26 | Active |
 | [Arduino Cloud 学生包](offers/arduino-for-github-students.md) | arduino.cc | 折扣 | 学生 | 2026-09-26 | Active |
-| [Blockchair 学生 API](offers/blockchair-student-api.md) | blockchair.com | 免费 | 学生 | 2026-09-26 | Active |
+| [Blockchair 学生 API](offers/blockchair-student-api.md) | blockchair.com | 免费 | 学生 | 2026-11-26 | Active |
 | [DeepScan 学生 6 个月](offers/deepscan-for-github-students.md) | deepscan.io | 试用 | 学生 | 2026-09-26 | Active |
 | [Honeybadger 学生一年](offers/honeybadger-for-github-students.md) | honeybadger.io | 免费 | 学生 | 2026-09-26 | Active |
 | [LocalStack 学生计划](offers/localstack-for-students.md) | localstack.cloud | 免费 | 学生 | 2026-09-26 | Active |
-| [TestMu AI 学生测试云](offers/testmu-ai-for-github-students.md) | testmuai.com | 免费 | 学生 | 2026-09-26 | Active |
+| [TestMu AI 学生测试云](offers/testmu-ai-for-github-students.md) | testmuai.com | 免费 | 学生 | 2026-11-26 | Active |
 | [New Relic 学生账户](offers/new-relic-for-students.md) | newrelic.com | 免费 | 学生 | 2026-09-26 | Active |
 | [Mapbox 教育账户](offers/mapbox-for-education.md) | mapbox.com | 免费 | 学生 | 2026-09-26 | Active |
 | [PopSQL 学生 Business](offers/popsql-for-github-students.md) | popsql.com | 免费 | 学生 | 2026-09-26 | Active |
-| [Requestly 学生专业版](offers/requestly-professional-for-github-students.md) | requestly.com | 免费 | 学生 | 2026-09-26 | Active |
+| [Requestly 学生专业版](offers/requestly-professional-for-github-students.md) | requestly.com | 免费 | 学生 | 2026-11-26 | Active |
 | [Pageclip 学生 Basic](offers/pageclip-for-github-students.md) | pageclip.co | 免费 | 学生 | 2026-09-26 | Active |
-| [POEditor 学生一年 Plus](offers/poeditor-for-github-students.md) | poeditor.com | 免费 | 学生 | 2026-09-26 | Active |
+| [POEditor 学生一年 Plus](offers/poeditor-for-github-students.md) | poeditor.com | 免费 | 学生 | 2026-11-26 | Active |
 | [Polypane 学生一年](offers/polypane-for-github-students.md) | polypane.app | 免费 | 学生 | 2026-09-26 | Active |
 | [Clerk Pro 学生免费](offers/clerk-github-student-pack.md) | clerk.com | 免费 | 学生 | 2026-11-23 | Active |
-| [Codecov 学生教师免费](offers/codecov-for-education.md) | about.codecov.io | 免费 | 所有人（含师生） | 2026-11-27 | Active |
-| [CodeScene 学生账号](offers/codescene-github-students.md) | codescene.com | 免费 | 学生 | 2026-11-27 | Active |
-| [ConfigCat Pro 学生免费](offers/configcat-github-students.md) | configcat.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Imgbot 学生免费压缩](offers/imgbot-github-students.md) | imgbot.net | 免费 | 学生 | 2026-11-27 | Active |
-| [Vaadin Pro 学生许可](offers/vaadin-student-program.md) | vaadin.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Xojo Pro 学生许可](offers/xojo-pro-github-students.md) | xojo.com | 免费 | 学生 | 2026-11-27 | Active |
+| [Codecov 学生教师免费](offers/codecov-for-education.md) | about.codecov.io | 免费 | 所有人（含师生） | 2026-11-26 | Active |
+| [CodeScene 学生账号](offers/codescene-github-students.md) | codescene.com | 免费 | 学生 | 2026-11-26 | Active |
+| [ConfigCat Pro 学生免费](offers/configcat-github-students.md) | configcat.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Imgbot 学生免费压缩](offers/imgbot-github-students.md) | imgbot.net | 免费 | 学生 | 2026-11-26 | Active |
+| [Vaadin Pro 学生许可](offers/vaadin-student-program.md) | vaadin.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Xojo Pro 学生许可](offers/xojo-pro-github-students.md) | xojo.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Perch 学生五折](offers/perch-student-discount.md) | perch.run | 折扣 | 学生 | 2026-11-29 | Active |
 
 </details>
 
@@ -336,17 +337,17 @@
 | [Loom 教育场景](offers/loom-for-education.md) | loom.com | 折扣 | 学生 | 2026-09-26 | Active |
 | [Linear 教育折扣](offers/linear-education-program.md) | linear.app | 折扣 | 所有人（含师生） | 2026-09-26 | Active |
 | [RoundPie 学生 Lite](offers/roundpie-for-github-students.md) | theroundpie.com | 免费 | 学生 | 2026-09-26 | Active |
-| [Appfigures 学生一年](offers/appfigures-github-students.md) | appfigures.com | 免费 | 学生 | 2026-11-27 | Active |
-| [HazeOver 学生 Mac 许可](offers/hazeover-github-students.md) | hazeover.com | 免费 | 学生 | 2026-11-27 | Active |
-| [RoundPie 学生 Lite](offers/roundpie-github-students.md) | theroundpie.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Simple Analytics 学生一年](offers/simple-analytics-github-students.md) | dashboard.simpleanalytics.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Wordtune 学生减免 30%](offers/wordtune-student-discount.md) | wordtune.com | 折扣 | 学生 | 2026-11-27 | Active |
+| [Appfigures 学生一年](offers/appfigures-github-students.md) | appfigures.com | 免费 | 学生 | 2026-11-26 | Active |
+| [HazeOver 学生 Mac 许可](offers/hazeover-github-students.md) | hazeover.com | 免费 | 学生 | 2026-11-26 | Active |
+| [RoundPie 学生 Lite](offers/roundpie-github-students.md) | theroundpie.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Simple Analytics 学生一年](offers/simple-analytics-github-students.md) | dashboard.simpleanalytics.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Wordtune 学生减免 30%](offers/wordtune-student-discount.md) | wordtune.com | 折扣 | 学生 | 2026-11-25 | Active |
 
 </details>
 
-### 🎨 设计与创意 / Design & Creative (31)
+### 🎨 设计与创意 / Design & Creative (32)
 
-<details><summary>展开 / Expand (31)</summary>
+<details><summary>展开 / Expand (32)</summary>
 
 | 福利 / Offer | 站点 | 类型 | 人群 | 核实日期 | 状态 |
 | --- | --- | --- | --- | --- | --- |
@@ -378,9 +379,10 @@
 | [Icons8 学生 3 个月](offers/icons8-for-github-students.md) | icons8.com | 免费 | 学生 | 2026-09-26 | Active |
 | [Lumion 教育许可](offers/lumion-educational-licenses.md) | lumion.com | 免费 | 所有人（含师生） | 2026-09-25 | Active |
 | [Portfoliobox 学生作品集 1 折](offers/portfoliobox-90-student-discount.md) | portfoliobox.com | 折扣 | 学生 | 2026-09-26 | Active |
-| [Bootstrap Studio 学生版](offers/bootstrap-studio-student.md) | bootstrapstudio.io | 免费 | 学生 | 2026-11-27 | Active |
-| [ToDiagram Pro 学生免费](offers/todiagram-github-students.md) | todiagram.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Visme Starter 学生三个月](offers/visme-github-students.md) | visme.co | 免费 | 学生 | 2026-11-27 | Active |
+| [Bootstrap Studio 学生版](offers/bootstrap-studio-student.md) | bootstrapstudio.io | 免费 | 学生 | 2026-11-26 | Active |
+| [ToDiagram Pro 学生免费](offers/todiagram-github-students.md) | todiagram.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Visme Starter 学生三个月](offers/visme-github-students.md) | visme.co | 免费 | 学生 | 2026-11-26 | Active |
+| [Eivi Pro 学生一个月](offers/eivi-student-pro.md) | eivi.pro | 免费 | 学生 | 2026-12-01 | Active |
 
 </details>
 
@@ -425,11 +427,11 @@
 | [Exploratory 学术计划](offers/exploratory-academic-plan.md) | exploratory.io | 免费 | 所有人（含师生） | 2026-09-26 | Active |
 | [Educative GitHub 学生 6 个月](offers/educative-for-github-students.md) | educative.io | 免费 | 学生 | 2026-09-26 | Active |
 | [Scrimba Pro 学生 1 个月](offers/scrimba-pro-for-github-students.md) | scrimba.com | 免费 | 学生 | 2026-09-26 | Active |
-| [CARTO 学生账号](offers/carto-student-account.md) | app.carto.com | 免费 | 学生 | 2026-11-27 | Active |
-| [DataCamp 学生三个月](offers/datacamp-github-students.md) | datacamp.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Deepnote 教育计划](offers/deepnote-education.md) | deepnote.com | 免费 | 所有人（含师生） | 2026-11-27 | Active |
-| [GoRails 学生一年](offers/gorails-github-students.md) | gorails.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Master.dev 学生半年](offers/master-dev-github-students.md) | master.dev | 免费 | 学生 | 2026-11-27 | Active |
+| [CARTO 学生账号](offers/carto-student-account.md) | app.carto.com | 免费 | 学生 | 2026-11-26 | Active |
+| [DataCamp 学生三个月](offers/datacamp-github-students.md) | datacamp.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Deepnote 教育计划](offers/deepnote-education.md) | deepnote.com | 免费 | 所有人（含师生） | 2026-11-26 | Active |
+| [GoRails 学生一年](offers/gorails-github-students.md) | gorails.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Master.dev 学生半年](offers/master-dev-github-students.md) | master.dev | 免费 | 学生 | 2026-11-26 | Active |
 
 </details>
 
@@ -460,8 +462,8 @@
 | [Proton 学生专属隐私套餐折扣](offers/proton-student-discount.md) | proton.me | 折扣 | 学生 | 2026-09-26 | Active |
 | [1Password 学生免费一年订阅（Student Beans 渠道）](offers/1password-free-1-year-subscription-via-student-beans.md) | studentbeans.com | 免费 | 学生 | 2026-09-26 | Active |
 | [Caido 教育许可（一年）](offers/caido-education-plan.md) | caido.io | 免费 | 所有人（含师生） | 2026-09-26 | Active |
-| [Astra Pro 学生半年](offers/astra-github-students.md) | getastra.com | 免费 | 学生 | 2026-11-27 | Active |
-| [Datadog Pro 学生两年](offers/datadog-github-students.md) | datadoghq.com | 免费 | 学生 | 2026-11-27 | Active |
+| [Astra Pro 学生半年](offers/astra-github-students.md) | getastra.com | 免费 | 学生 | 2026-11-26 | Active |
+| [Datadog Pro 学生两年](offers/datadog-github-students.md) | datadoghq.com | 免费 | 学生 | 2026-11-26 | Active |
 
 </details>
 
@@ -508,13 +510,13 @@
 | [Panda Mobile 留学生美国手机套餐](offers/panda-mobile-international-student-phone-plan.md) | pandamobile.com | 折扣 | 学生 | 2026-09-26 | Active |
 | [Singtel hi! YAY! 学生预付费套餐](offers/singtel-hi-yay-student-prepaid.md) | singtel.com | 免费 | 学生 | 2026-09-26 | Active |
 | [AT&T Signature Savings 学生折扣](offers/at-and-t-signature-savings-for-students.md) | att.com | 折扣 | 学生 | 2026-09-26 | Active |
-| [Adafruit IO+ 学生一年](offers/adafruit-github-students.md) | adafruit.com | 免费 | 学生 | 2026-11-27 | Active |
+| [Adafruit IO+ 学生一年](offers/adafruit-github-students.md) | adafruit.com | 免费 | 学生 | 2026-11-26 | Active |
 
 </details>
 
 ## 📦 数据文件 / Data
 
-- [`data/offers.json`](data/offers.json) — 328 条福利结构化数据（中英双语 + 领取步骤 + 官网链接 + 核实日期）
+- [`data/offers.json`](data/offers.json) — 330 条福利结构化数据（中英双语 + 领取步骤 + 官网链接 + 核实日期）
 - [`data/offers.csv`](data/offers.csv) — 福利表格版本
 - [`data/nav_offers.json`](data/nav_offers.json) — 267 条 nav 项目数据（含教程演示、适配邮箱、官网链接、标签）
 - [`nav/README.md`](nav/README.md) — 267 个 nav 项目总索引（前台可见）
@@ -525,7 +527,7 @@
 - [`docs/edu-verification.md`](docs/edu-verification.md) — 教育邮箱真伪性查询说明与核验清单
 - [`docs/auto-sync.md`](docs/auto-sync.md) — 自动同步机制与定时任务说明
 - [`docs/sync-status.md`](docs/sync-status.md) — 最近一次同步结果
-- [`offers/`](offers/) — 328 篇完整详情页
+- [`offers/`](offers/) — 330 篇完整详情页
 
 ## ⚠️ 免责声明 / Disclaimer
 
