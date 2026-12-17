@@ -1,6 +1,6 @@
 # 📚 学习与科研 / Learning & Research
 
-> 共 **40** 项福利 · [返回首页](../../README.md)
+> 共 **39** 项福利 · [返回首页](../../README.md)
 
 | # | 福利 / Offer | 官网 | 福利类型 | 适用人群 | 最近核实 | 状态 |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -35,15 +35,14 @@
 | 29 | [Wolfram\|Alpha Pro 学生价](../../offers/wolfram-alpha-pro-student-pricing.md) | wolframalpha.com | 免费 | 学生 | 2026-09-25 | Active |
 | 30 | [RWS Campus 学生认证（免费 Trados Studio）](../../offers/rws-campus-student-certification-free-trados-studio.md) | rws.com | 免费 | 学生 | 2026-09-26 | Active |
 | 31 | [ChemDraw 高校站点订阅](../../offers/chemdraw-site-subscription.md) | connect.revvitysignals.com | 免费 | 学生 | 2026-09-26 | Active |
-| 32 | [Paperguide 学术研究](../../offers/paperguide-research-plans.md) | paperguide.ai | 免费 | 学生 | 2026-09-25 | Active |
-| 33 | [Exploratory 学术计划](../../offers/exploratory-academic-plan.md) | exploratory.io | 免费 | 所有人（含师生） | 2026-09-26 | Active |
-| 34 | [Educative GitHub 学生 6 个月](../../offers/educative-for-github-students.md) | educative.io | 免费 | 学生 | 2026-09-26 | Active |
-| 35 | [Scrimba Pro 学生 1 个月](../../offers/scrimba-pro-for-github-students.md) | scrimba.com | 免费 | 学生 | 2026-09-26 | Active |
-| 36 | [CARTO 学生账号](../../offers/carto-student-account.md) | app.carto.com | 免费 | 学生 | 2026-11-27 | Active |
-| 37 | [DataCamp 学生三个月](../../offers/datacamp-github-students.md) | datacamp.com | 免费 | 学生 | 2026-11-27 | Active |
-| 38 | [Deepnote 教育计划](../../offers/deepnote-education.md) | deepnote.com | 免费 | 所有人（含师生） | 2026-11-27 | Active |
-| 39 | [GoRails 学生一年](../../offers/gorails-github-students.md) | gorails.com | 免费 | 学生 | 2026-11-27 | Active |
-| 40 | [Master.dev 学生半年](../../offers/master-dev-github-students.md) | master.dev | 免费 | 学生 | 2026-11-27 | Active |
+| 32 | [Exploratory 学术计划](../../offers/exploratory-academic-plan.md) | exploratory.io | 免费 | 所有人（含师生） | 2026-09-26 | Active |
+| 33 | [Educative GitHub 学生 6 个月](../../offers/educative-for-github-students.md) | educative.io | 免费 | 学生 | 2026-09-26 | Active |
+| 34 | [Scrimba Pro 学生 1 个月](../../offers/scrimba-pro-for-github-students.md) | scrimba.com | 免费 | 学生 | 2026-09-26 | Active |
+| 35 | [CARTO 学生账号](../../offers/carto-student-account.md) | app.carto.com | 免费 | 学生 | 2026-11-26 | Active |
+| 36 | [DataCamp 学生三个月](../../offers/datacamp-github-students.md) | datacamp.com | 免费 | 学生 | 2026-11-26 | Active |
+| 37 | [Deepnote 教育计划](../../offers/deepnote-education.md) | deepnote.com | 免费 | 所有人（含师生） | 2026-11-26 | Active |
+| 38 | [GoRails 学生一年](../../offers/gorails-github-students.md) | gorails.com | 免费 | 学生 | 2026-11-26 | Active |
+| 39 | [Master.dev 学生半年](../../offers/master-dev-github-students.md) | master.dev | 免费 | 学生 | 2026-11-26 | Active |
 
 ---
 
